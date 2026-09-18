@@ -17,7 +17,7 @@ gsap.registerPlugin(ScrollTrigger);
 const journeySteps = [
   {
     phase: "Foundation",
-    year: "2023 - 2027",
+    year: "2023 - 2024",
     description:
       "Started BS Software Engineering at FAST-NUCES Islamabad. Built strong fundamentals in C++, object-oriented programming, and core data structures & algorithms.",
     color: "#00F0FF",
